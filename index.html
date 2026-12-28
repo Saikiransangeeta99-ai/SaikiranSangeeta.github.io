@@ -33,7 +33,12 @@
     body {
       font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
         sans-serif;
-      background: radial-gradient(circle at top, #111827 0, #020617 55%, #000 100%);
+      background: radial-gradient(
+        circle at top,
+        #111827 0,
+        #020617 55%,
+        #000 100%
+      );
       color: var(--text);
       line-height: 1.6;
       -webkit-font-smoothing: antialiased;
@@ -85,7 +90,13 @@
       width: 18px;
       height: 18px;
       border-radius: 999px;
-      background: radial-gradient(circle at 30% 30%, #f9fafb, #22c55e 40%, #22c55e 60%, #14532d 100%);
+      background: radial-gradient(
+        circle at 30% 30%,
+        #f9fafb,
+        #22c55e 40%,
+        #22c55e 60%,
+        #14532d 100%
+      );
       box-shadow: 0 0 16px rgba(34, 197, 94, 0.8);
       border: 3px solid rgba(15, 23, 42, 0.95);
     }
@@ -185,10 +196,12 @@
       main {
         grid-template-columns: minmax(0, 1fr);
       }
+
       .contact {
         order: 3;
         width: 100%;
       }
+
       header {
         margin-bottom: 18px;
       }
@@ -213,7 +226,11 @@
       content: "";
       flex: 1;
       height: 1px;
-      background: linear-gradient(to right, rgba(148, 163, 184, 0.6), transparent);
+      background: linear-gradient(
+        to right,
+        rgba(148, 163, 184, 0.6),
+        transparent
+      );
     }
 
     .card {
@@ -265,7 +282,7 @@
       display: flex;
       flex-wrap: wrap;
       gap: 6px;
-      margin-top: 6px;
+      margin-top: 10px;
     }
 
     .badge {
@@ -353,6 +370,16 @@
       color: var(--text-soft);
     }
 
+    .project-description {
+      margin-top: 10px;
+      margin-bottom: 12px;
+    }
+
+    .project-heading {
+      color: var(--accent);
+      font-size: 1rem;
+    }
+
     footer {
       margin-top: 24px;
       font-size: 0.76rem;
@@ -362,23 +389,32 @@
     }
   </style>
 </head>
+
 <body>
   <div class="page">
+
+    <!-- HEADER -->
     <header>
       <div class="hero-text">
+
         <div class="name-pill">
           <span class="name-pill-dot"></span>
           Open to Sr. Citrix / AVD / Windows roles
         </div>
+
         <h1 class="hero-title">Sai Kiran Sangeeta</h1>
+
         <p class="hero-subtitle">
-          Sr. Citrix / AVD / Windows Administrator &amp; IT Infrastructure Specialist
-          with 7+ years of experience across Citrix, Azure Virtual Desktop, Windows
-          Server and VMware in large enterprise environments.
+          Sr. Citrix / AVD / Windows Administrator &amp;
+          IT Infrastructure Specialist with 7+ years of experience
+          across Citrix, Azure Virtual Desktop, Windows Server
+          and VMware in large enterprise environments.
         </p>
+
         <p class="tagline">
-          Citrix XenApp/XenDesktop • PVS / MCS • NetScaler • AVD • FSLogix •
-          VMware ESXi / vCenter • ITIL Operations
+          Citrix XenApp/XenDesktop • PVS / MCS • NetScaler •
+          AVD • FSLogix • VMware ESXi / vCenter •
+          AWS WorkSpaces • ITIL Operations
         </p>
 
         <div class="hero-meta">
@@ -386,296 +422,463 @@
             <span class="chip-dot"></span>
             7+ years experience
           </div>
-          <div class="chip">Citrix &amp; AVD Specialist</div>
-          <div class="chip">Hyderabad, India (IST)</div>
+
+          <div class="chip">
+            Citrix &amp; AVD Specialist
+          </div>
+
+          <div class="chip">
+            AWS WorkSpaces
+          </div>
+
+          <div class="chip">
+            Hyderabad, India (IST)
+          </div>
         </div>
       </div>
 
+      <!-- CONTACT -->
       <aside class="contact">
+
         <div class="contact-title">Contact</div>
+
         <div class="contact-item">
           <div class="contact-label">Phone</div>
-          <div class="contact-value">+91-9494259982</div>
+          <div class="contact-value">
+            +91-9494259982
+          </div>
         </div>
+
         <div class="contact-item">
           <div class="contact-label">Email</div>
           <div class="contact-value">
-            <a href="mailto:kiran.sangeeta99@gmail.com">kiran.sangeeta99@gmail.com</a>
+            <a href="mailto:kiran.sangeeta99@gmail.com">
+              kiran.sangeeta99@gmail.com
+            </a>
           </div>
         </div>
+
         <div class="contact-item">
           <div class="contact-label">LinkedIn</div>
           <div class="contact-value">
-            <a href="https://www.linkedin.com/in/saikiran-sangeeta-b8bab2256/" target="_blank"
-              >linkedin.com/in/saikiran-sangeeta-b8bab2256</a
+            <a
+              href="https://www.linkedin.com/in/saikiran-sangeeta-b8bab2256/"
+              target="_blank"
+              rel="noopener noreferrer"
             >
+              linkedin.com/in/saikiran-sangeeta-b8bab2256
+            </a>
           </div>
         </div>
+
         <div class="contact-item">
           <div class="contact-label">Location</div>
-          <div class="contact-value">Hyderabad, India</div>
+          <div class="contact-value">
+            Hyderabad, India
+          </div>
         </div>
+
       </aside>
     </header>
 
     <main>
-      <!-- Left column -->
+
+      <!-- LEFT COLUMN -->
       <div>
-        <!-- Summary -->
+
+        <!-- SUMMARY -->
         <section>
           <h2>Summary</h2>
+
           <div class="card summary">
-            IT Infrastructure Specialist with <strong>7+ years</strong> of hands-on
-            experience in <strong>Citrix Administration, Azure Virtual Desktop (AVD),
-            Windows Server</strong> and <strong>VMware</strong> across large-scale,
-            global enterprises. Specialized in
-            <strong>Citrix XenApp/XenDesktop (6.5–2402 LTSR)</strong>, PVS/MCS,
-            <strong>NetScaler</strong>, <strong>FSLogix</strong>, and Azure workloads,
-            with a strong focus on <strong>performance optimization, MFA integration,
-            VDI lifecycle management</strong> and ITIL-based operations.
+            IT Infrastructure Specialist with
+            <strong>7+ years</strong> of hands-on experience in
+            <strong>
+              Citrix Administration, Azure Virtual Desktop (AVD),
+              Windows Server
+            </strong>
+            and <strong>VMware</strong> across large-scale,
+            global enterprises.
+
+            Specialized in
+            <strong>
+              Citrix XenApp/XenDesktop (6.5–2402 LTSR)
+            </strong>,
+            PVS/MCS,
+            <strong>NetScaler</strong>,
+            <strong>FSLogix</strong>,
+            and Azure workloads.
+
+            Strong focus on
+            <strong>
+              performance optimization, MFA integration,
+              VDI lifecycle management
+            </strong>
+            and ITIL-based operations.
+
+            Also involved in learning and supporting
+            <strong>Amazon WorkSpaces</strong>
+            operational processes, including virtual desktop
+            health monitoring, troubleshooting, incident
+            management, and image management support.
           </div>
         </section>
 
-        <!-- Experience -->
+        <!-- EXPERIENCE -->
         <section>
           <h2>Experience</h2>
+
           <div class="card">
+
+            <!-- NTT DATA -->
             <div class="experience-item">
+
               <div class="exp-header">
                 <div>
                   <div class="exp-role">
                     Sr. Citrix / Azure Administrator
                   </div>
+
                   <div class="exp-company">
                     NTT DATA, Hyderabad
                   </div>
                 </div>
-                <div class="exp-meta">Oct 2022 – Present</div>
+
+                <div class="exp-meta">
+                  Oct 2022 – Present
+                </div>
               </div>
+
               <ul class="exp-bullets">
                 <li>
-                  L2 ownership for global Citrix environments with 5000+ concurrent users,
-                  handling escalations and ensuring high availability for business-critical
+                  L2 ownership for global Citrix environments
+                  with 5000+ concurrent users, handling escalations
+                  and ensuring high availability for business-critical
                   applications.
                 </li>
+
                 <li>
-                  Administered Citrix XenApp/XenDesktop 6.x–7.x/7.15/1912/2203/2402, including
-                  StoreFront, Web Interface, Delivery Groups, and policies.
+                  Administered Citrix XenApp/XenDesktop
+                  6.x–7.x/7.15/1912/2203/2402, including StoreFront,
+                  Web Interface, Delivery Groups, and policies.
                 </li>
+
                 <li>
-                  Managed core Citrix infrastructure: DDC, PVS/MCS, vDisks, golden images,
-                  ISO updates and master images across pooled and dedicated VDI.
+                  Managed core Citrix infrastructure:
+                  DDC, PVS/MCS, vDisks, golden images,
+                  ISO updates and master images across pooled
+                  and dedicated VDI.
                 </li>
+
                 <li>
-                  Administered Symantec VIP MFA (token provisioning, activation/deactivation,
-                  enrollment and troubleshooting) across StoreFront and NetScaler.
+                  Administered Symantec VIP MFA including
+                  token provisioning, activation/deactivation,
+                  enrollment and troubleshooting across
+                  StoreFront and NetScaler.
                 </li>
+
                 <li>
-                  Supported Citrix Cloud, NetScaler and Azure: load balancing, SSL
-                  certificates, session policies and ICA/IMA troubleshooting.
+                  Supported Citrix Cloud, NetScaler and Azure:
+                  load balancing, SSL certificates,
+                  session policies and ICA/IMA troubleshooting.
                 </li>
+
                 <li>
-                  Resolved profile corruption, login failures, session slowness and connection
-                  drops; improved overall VDI stability to 99.7% uptime.
+                  Resolved profile corruption, login failures,
+                  session slowness and connection drops;
+                  improved overall VDI stability to 99.7% uptime.
                 </li>
+
                 <li>
-                  Managed XenApp 6.5 via AppCenter, including app publishing, session
-                  shadowing, printer mapping and server load evaluation.
+                  Managed XenApp 6.5 via AppCenter, including
+                  app publishing, session shadowing,
+                  printer mapping and server load evaluation.
                 </li>
+
                 <li>
-                  Performed daily health checks, patch compliance and proactive monitoring to
-                  reduce incident volume by 30%.
+                  Performed daily health checks, patch compliance
+                  and proactive monitoring to reduce incident
+                  volume by 30%.
                 </li>
+
                 <li>
                   Supported VMware ESXi/vCenter for Citrix workloads:
-                  snapshots, cloning, VM templates and vMotion troubleshooting.
+                  snapshots, cloning, VM templates and
+                  vMotion troubleshooting.
                 </li>
+
                 <li>
-                  Leveraged Citrix Director and EdgeSight for monitoring, reporting and
-                  performance tuning.
+                  Leveraged Citrix Director and EdgeSight
+                  for monitoring, reporting and performance tuning.
                 </li>
+
                 <li>
-                  Followed ITIL for Incident, Request, Change and Problem Management using
-                  ServiceNow; participated in client &amp; bridge calls.
+                  Followed ITIL for Incident, Request, Change
+                  and Problem Management using ServiceNow;
+                  participated in client and bridge calls.
                 </li>
               </ul>
             </div>
 
+            <!-- AVD -->
             <div class="experience-item">
+
               <div class="exp-header">
                 <div>
                   <div class="exp-role">
                     AVD Engineer (L1)
                   </div>
+
                   <div class="exp-company">
                     NTT DATA, Azure Virtual Desktop Practice
                   </div>
                 </div>
-                <div class="exp-meta">Tenure within NTT DATA role</div>
+
+                <div class="exp-meta">
+                  Tenure within NTT DATA role
+                </div>
               </div>
+
               <ul class="exp-bullets">
                 <li>
-                  Assisted in deploying and configuring AVD host pools, session hosts and VMs
+                  Assisted in deploying and configuring
+                  AVD host pools, session hosts and VMs
                   using Azure Portal.
                 </li>
+
                 <li>
-                  Supported creation and optimization of master images (pooled &amp; personal)
+                  Supported creation and optimization
+                  of master images (pooled and personal)
                   to standardize performance.
                 </li>
+
                 <li>
-                  Monitored host performance and health using Azure Monitor and Log Analytics,
+                  Monitored host performance and health
+                  using Azure Monitor and Log Analytics,
                   enabling early detection of issues.
                 </li>
+
                 <li>
-                  Troubleshot FSLogix profile containers and storage issues to stabilize user
+                  Troubleshot FSLogix profile containers
+                  and storage issues to stabilize user
                   login experience.
                 </li>
+
                 <li>
-                  Performed routine AVD operations: patching, updates, autoscaling and
-                  maintenance for compliant, stable environments.
+                  Performed routine AVD operations:
+                  patching, updates, autoscaling and maintenance
+                  for compliant, stable environments.
                 </li>
+
                 <li>
-                  Contributed to automation with PowerShell, Azure CLI and Automation, improving
+                  Contributed to automation with PowerShell,
+                  Azure CLI and Automation, improving
                   AVD stability by 35%.
                 </li>
+
                 <li>
-                  Helped implement Conditional Access, MFA and security controls; supported
-                  user onboarding/offboarding.
+                  Helped implement Conditional Access,
+                  MFA and security controls;
+                  supported user onboarding/offboarding.
                 </li>
               </ul>
             </div>
 
+            <!-- ITC INFOTECH -->
             <div class="experience-item">
+
               <div class="exp-header">
                 <div>
                   <div class="exp-role">
                     Sr. Citrix / System (Windows) Administrator
                   </div>
+
                   <div class="exp-company">
                     ITC Infotech, Hyderabad
                   </div>
                 </div>
-                <div class="exp-meta">Aug 2017 – Oct 2022</div>
+
+                <div class="exp-meta">
+                  Aug 2017 – Oct 2022
+                </div>
               </div>
+
               <ul class="exp-bullets">
                 <li>
-                  Implemented and administered Citrix XenApp 6.5 / 7.x / 1912 LTSR and
-                  XenDesktop 5.6 / 7.x / 1912 LTSR across global sites.
+                  Implemented and administered Citrix XenApp
+                  6.5 / 7.x / 1912 LTSR and XenDesktop
+                  5.6 / 7.x / 1912 LTSR across global sites.
                 </li>
+
                 <li>
-                  Managed CVAD 1912 / 2203 LTSR environments supporting 15,000+ concurrent
-                  users, improving platform stability and UX.
+                  Managed CVAD 1912 / 2203 LTSR environments
+                  supporting 15,000+ concurrent users,
+                  improving platform stability and UX.
                 </li>
+
                 <li>
-                  Deployed and maintained VDI using PVS and MCS: vDisk creation/versioning,
-                  streaming and golden image lifecycle.
+                  Deployed and maintained VDI using PVS and MCS:
+                  vDisk creation/versioning, streaming and
+                  golden image lifecycle.
                 </li>
+
                 <li>
-                  Installed and managed Citrix Provisioning Services, Delivery Controllers,
-                  StoreFront and full site configurations.
+                  Installed and managed Citrix Provisioning Services,
+                  Delivery Controllers, StoreFront and
+                  full site configurations.
                 </li>
+
                 <li>
-                  Configured Citrix NetScaler 12.1/13.1: load balancing, SSL, monitors,
+                  Configured Citrix NetScaler 12.1/13.1:
+                  load balancing, SSL, monitors,
                   traffic policies and GSLB failover.
                 </li>
+
                 <li>
-                  Diagnosed ICA/IMA connectivity, login, profile and performance issues using
+                  Diagnosed ICA/IMA connectivity, login,
+                  profile and performance issues using
                   Director and EdgeSight, reducing escalations.
                 </li>
+
                 <li>
-                  Delivered Windows Server/IIS/backend app support, ensuring integration with
-                  Citrix front-end.
+                  Delivered Windows Server/IIS/backend app support,
+                  ensuring integration with Citrix front-end.
                 </li>
+
                 <li>
-                  Executed monthly patching and deployments; supported Citrix Cloud and Azure
-                  hybrid delivery.
+                  Executed monthly patching and deployments;
+                  supported Citrix Cloud and Azure hybrid delivery.
                 </li>
+
                 <li>
-                  Led XenApp 6.5 → 7.x migrations and modernization projects; increased app
-                  launch success by 15%.
+                  Led XenApp 6.5 to 7.x migrations and
+                  modernization projects;
+                  increased app launch success by 15%.
                 </li>
+
                 <li>
-                  Cut troubleshooting time by 40% via SOPs and runbooks for MFA, vDisk and
-                  NetScaler issues.
+                  Cut troubleshooting time by 40% via SOPs
+                  and runbooks for MFA, vDisk and NetScaler issues.
                 </li>
+
                 <li>
-                  Created RCAs and documentation; followed ITIL processes using ServiceNow for
-                  Incident/Change/Problem.
+                  Created RCAs and documentation;
+                  followed ITIL processes using ServiceNow
+                  for Incident, Change and Problem Management.
                 </li>
               </ul>
             </div>
+
           </div>
         </section>
-      </div>
 
-      <!-- Projects -->
-      <section id="projects">
-        <h2>Projects</h2>
+        <!-- PROJECTS -->
+        <section id="projects">
 
-        <div class="card">
-          <div class="experience-item">
+          <h2>Projects</h2>
 
-            <div class="exp-header">
-              <div>
-                <div class="exp-role">
-                  ASM | AWS WorkSpaces Support
-                </div>
+          <div class="card">
 
-                <div class="exp-company">
-                  Amazon WorkSpaces
+            <div class="experience-item">
+
+              <div class="exp-header">
+                <div>
+                  <div class="exp-role project-heading">
+                    ASM | AWS WorkSpaces Support
+                  </div>
+
+                  <div class="exp-company">
+                    Amazon WorkSpaces | Cloud VDI Operations
+                  </div>
                 </div>
               </div>
-            </div>
 
-            <p class="summary">
-              AWS WorkSpaces support project focused on
-              virtual desktop infrastructure operations,
-              health monitoring, troubleshooting,
-              incident management, and image management support.
-            </p>
+              <p class="summary project-description">
+                ASM is an AWS WorkSpaces support project focused
+                on virtual desktop infrastructure operations,
+                monitoring, incident troubleshooting,
+                image management support, and operational maintenance.
 
-            <ul class="exp-bullets">
-              <li>
-                Monitoring AWS WorkSpaces health and availability.
-              </li>
-              <li>
-                Troubleshooting user login, connectivity,
-                and performance issues.
-              </li>
-              <li>
-                Supporting WorkSpaces restart, rebuild,
-                and restore operations through approved processes.
-              </li>
-              <li>
-                Assisting with WorkSpaces image management
-                and maintenance activities.
-              </li>
-              <li>
-                Supporting incident management,
-                documentation, and escalation.
-              </li>
-            </ul>
+                The project covers day-to-day support responsibilities
+                and structured troubleshooting processes to support
+                reliable virtual desktop services.
+              </p>
 
-            <div class="badge-row">
-              <span class="badge">AWS WorkSpaces</span>
-              <span class="badge">VDI</span>
-              <span class="badge">Cloud Support</span>
-              <span class="badge">ITIL</span>
+              <ul class="exp-bullets">
+
+                <li>
+                  AWS WorkSpaces health monitoring and
+                  operational status verification.
+                </li>
+
+                <li>
+                  Troubleshooting WorkSpaces login failures,
+                  connection issues, and performance problems.
+                </li>
+
+                <li>
+                  Supporting user access issues and coordinating
+                  resolution with relevant infrastructure teams.
+                </li>
+
+                <li>
+                  Coordinating WorkSpaces reboot, rebuild,
+                  restore, and maintenance activities
+                  through approved operational processes.
+                </li>
+
+                <li>
+                  Supporting WorkSpaces image management,
+                  image updates, and maintenance activities.
+                </li>
+
+                <li>
+                  Assisting with incident investigation,
+                  troubleshooting documentation,
+                  and escalation management.
+                </li>
+
+                <li>
+                  Following ITIL-based Incident, Request,
+                  and Change Management processes.
+                </li>
+
+              </ul>
+
+              <div class="badge-row">
+                <span class="badge">Amazon WorkSpaces</span>
+                <span class="badge">AWS</span>
+                <span class="badge">VDI</span>
+                <span class="badge">Cloud Support</span>
+                <span class="badge">Image Management</span>
+                <span class="badge">ITIL</span>
+              </div>
+
             </div>
 
           </div>
-        </div>
-      </section>
+        </section>
 
-      <!-- Right column -->
+      </div>
+      <!-- END LEFT COLUMN -->
+
+      <!-- RIGHT COLUMN -->
       <aside>
-        <!-- Skills -->
+
+        <!-- SKILLS -->
         <section>
           <h2>Skills</h2>
+
           <div class="card sidebar-card">
+
             <div class="skills-grid">
+
+              <!-- CITRIX -->
               <div>
-                <div class="skill-block-title">Citrix</div>
+                <div class="skill-block-title">
+                  Citrix
+                </div>
+
                 <ul>
                   <li>XenApp/XenDesktop 6.5–2402 LTSR</li>
                   <li>CVAD 1912 / 2203 / 2402</li>
@@ -687,18 +890,30 @@
                   <li>License Server, Data Store</li>
                 </ul>
               </div>
+
+              <!-- AWS WORKSPACES -->
               <div>
-                <div>
-  <div class="skill-block-title">AWS WorkSpaces</div>
-  <ul>
-    <li>Amazon WorkSpaces Support</li>
-    <li>Virtual Desktop Monitoring</li>
-    <li>Connectivity Troubleshooting</li>
-    <li>Image Management Support</li>
-    <li>Incident Management</li>
-  </ul>
-</div>
-                <div class="skill-block-title">NetScaler &amp; MFA</div>
+                <div class="skill-block-title">
+                  AWS WorkSpaces
+                </div>
+
+                <ul>
+                  <li>Amazon WorkSpaces Support</li>
+                  <li>Virtual Desktop Monitoring</li>
+                  <li>Login &amp; Connectivity Troubleshooting</li>
+                  <li>Performance Troubleshooting</li>
+                  <li>Image Management Support</li>
+                  <li>Incident Management</li>
+                  <li>Operational Health Checks</li>
+                </ul>
+              </div>
+
+              <!-- NETSCALER -->
+              <div>
+                <div class="skill-block-title">
+                  NetScaler &amp; MFA
+                </div>
+
                 <ul>
                   <li>Gateway &amp; Load Balancing</li>
                   <li>SSL certs &amp; policies</li>
@@ -706,8 +921,13 @@
                   <li>Symantec VIP MFA</li>
                 </ul>
               </div>
+
+              <!-- AVD -->
               <div>
-                <div class="skill-block-title">AVD &amp; Azure</div>
+                <div class="skill-block-title">
+                  AVD &amp; Azure
+                </div>
+
                 <ul>
                   <li>Host pools &amp; session hosts</li>
                   <li>FSLogix profiles</li>
@@ -716,8 +936,13 @@
                   <li>Autoscaling &amp; automation</li>
                 </ul>
               </div>
+
+              <!-- VMWARE -->
               <div>
-                <div class="skill-block-title">VMware &amp; Windows</div>
+                <div class="skill-block-title">
+                  VMware &amp; Windows
+                </div>
+
                 <ul>
                   <li>vSphere ESX/ESXi 5.x–6.x</li>
                   <li>vCenter, HA/DRS</li>
@@ -726,105 +951,155 @@
                   <li>Windows 2008–2019, 10/11</li>
                 </ul>
               </div>
+
+              <!-- TOOLS -->
               <div>
-                <div class="skill-block-title">Tools &amp; Process</div>
+                <div class="skill-block-title">
+                  Tools &amp; Process
+                </div>
+
                 <ul>
                   <li>ServiceNow, BMC Remedy</li>
                   <li>HP SM9, ControlUp</li>
                   <li>ITIL-based operations</li>
                 </ul>
               </div>
+
             </div>
 
             <div class="badge-row">
               <span class="badge">Citrix VDI</span>
               <span class="badge">AVD</span>
+              <span class="badge">AWS WorkSpaces</span>
               <span class="badge">NetScaler</span>
               <span class="badge">FSLogix</span>
               <span class="badge">VMware</span>
               <span class="badge">ITIL</span>
             </div>
+
           </div>
         </section>
 
-        <!-- Certifications -->
+        <!-- CERTIFICATIONS -->
         <section>
           <h2>Certifications</h2>
+
           <div class="card sidebar-card">
+
             <ul class="cert-list">
+
               <li class="cert-item">
                 <div class="cert-name">
                   CCNA 2020: Virtualization Concepts
                 </div>
                 <div class="cert-meta">
-                  Skillsoft &middot; Nov 2025 &middot; ID: 17248289
+                  Skillsoft &middot; Nov 2025
+                  &middot; ID: 17248289
                 </div>
               </li>
+
               <li class="cert-item">
                 <div class="cert-name">
-                  Microsoft Azure Administrator: Management Groups &amp; Resource Groups
+                  Microsoft Azure Administrator:
+                  Management Groups &amp; Resource Groups
                 </div>
                 <div class="cert-meta">
-                  Skillsoft &middot; Nov 2025 &middot; ID: 17248415
+                  Skillsoft &middot; Nov 2025
+                  &middot; ID: 17248415
                 </div>
               </li>
+
               <li class="cert-item">
-                <div class="cert-name">Project Management Foundations</div>
+                <div class="cert-name">
+                  Project Management Foundations
+                </div>
                 <div class="cert-meta">
                   LinkedIn &middot; Nov 2025
                 </div>
               </li>
+
               <li class="cert-item">
-                <div class="cert-name">Learning Virtualization</div>
+                <div class="cert-name">
+                  Learning Virtualization
+                </div>
                 <div class="cert-meta">
                   LinkedIn &middot; Apr 2025
                 </div>
               </li>
+
               <li class="cert-item">
-                <div class="cert-name">GenAI Academy: White Belt</div>
+                <div class="cert-name">
+                  GenAI Academy: White Belt
+                </div>
                 <div class="cert-meta">
-                  NTT DATA Inc &middot; Mar 2025 &middot; ID: 13762441
+                  NTT DATA Inc &middot; Mar 2025
+                  &middot; ID: 13762441
                 </div>
               </li>
+
               <li class="cert-item">
                 <div class="cert-name">
                   Career Essentials in System Administration
                 </div>
                 <div class="cert-meta">
-                  Microsoft &amp; LinkedIn &middot; Jun 2024
+                  Microsoft &amp; LinkedIn
+                  &middot; Jun 2024
                 </div>
               </li>
+
               <li class="cert-item">
                 <div class="cert-name">
-                  Citrix XenDesktop 7: Administration &amp; Virtual Machines
+                  Citrix XenDesktop 7:
+                  Administration &amp; Virtual Machines
                 </div>
                 <div class="cert-meta">
-                  Skillsoft &middot; Jun 2024 &middot; ID: 9608362
+                  Skillsoft &middot; Jun 2024
+                  &middot; ID: 9608362
                 </div>
               </li>
+
             </ul>
+
           </div>
         </section>
 
-        <!-- Education -->
+        <!-- EDUCATION -->
         <section>
           <h2>Education</h2>
+
           <div class="card sidebar-card">
-            <div><strong>B.Sc (Computers)</strong></div>
+            <div>
+              <strong>B.Sc (Computers)</strong>
+            </div>
+
             <div>SVU, India</div>
-            <div class="exp-meta">2012 – 2015</div>
+
+            <div class="exp-meta">
+              2012 – 2015
+            </div>
           </div>
         </section>
+
       </aside>
+      <!-- END RIGHT COLUMN -->
+
     </main>
 
+    <!-- FOOTER -->
     <footer>
-      &copy; <span id="year"></span> Sai Kiran Sangeeta &mdash; Sr. Citrix / AVD / Windows Administrator
+      &copy;
+      <span id="year"></span>
+      Sai Kiran Sangeeta
+      &mdash;
+      Sr. Citrix / AVD / Windows Administrator
     </footer>
+
   </div>
 
   <script>
-    document.getElementById("year").textContent = new Date().getFullYear();
+    document.getElementById("year").textContent =
+      new Date().getFullYear();
   </script>
+
 </body>
 </html>
